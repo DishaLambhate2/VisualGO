@@ -1,0 +1,38 @@
+button:focus,
+select:focus,
+svg:focus {
+  outline: none;
+}
+.recharts-surface:focus {
+  outline: none;
+}
+
+.recharts-wrapper:focus {
+  outline: none;
+}
+
+/* --- AI Chatbot Markdown Styles --- */
+.markdown-content p {
+  margin: 0 0 8px 0;
+}
+.markdown-content p:last-child {
+  margin-bottom: 0;
+}
+.markdown-content ul, .markdown-content ol {
+  margin: 4px 0;
+  padding-left: 20px;
+}
+.markdown-content li {
+  margin-bottom: 4px;
+}
+.markdown-content h1, .markdown-content h2, .markdown-content h3 {
+  margin: 12px 0 8px 0;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.markdown-content code {
+  background: #e2e8f0;
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-family: monospace;
+}

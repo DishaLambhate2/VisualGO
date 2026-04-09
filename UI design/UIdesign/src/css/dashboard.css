@@ -1,0 +1,284 @@
+/* Integrated Dashboard Styles - Consistent Layout */
+
+:root {
+    --dash-bg: var(--bg-body);
+    --dash-card-bg: var(--bg-sidebar);
+    --dash-border: var(--border-color);
+    --dash-text-main: var(--text-primary);
+    --dash-text-muted: var(--text-secondary);
+    --dash-primary: #78176B;
+    --dash-primary-hover: #5d1152;
+    --dash-success: #10b981;
+    --dash-danger: #ef4444;
+}
+
+/* Main Dashboard Wrapper */
+.dash-main-refactored {
+    height: calc(100vh - 64px);
+    overflow: hidden;
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+/* Dashboard Toolbar */
+.dashboard-toolbar2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.toolbar-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.dash-date-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(120, 23, 107, 0.08);
+    color: var(--dash-primary);
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    border: 1px solid rgba(120, 23, 107, 0.15);
+}
+
+.dash-date-badge span {
+    max-width: 200px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Stats Grid */
+.dash-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.dash-stat-card {
+    background: var(--dash-card-bg);
+    padding: 16px;
+    border-radius: 20px;
+    border: 1px solid var(--dash-border);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    position: relative;
+    overflow: hidden;
+}
+
+.dash-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.06);
+    border-color: var(--dash-primary);
+}
+
+.dash-stat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3px;
+}
+
+.dash-stat-title {
+    color: var(--dash-text-muted);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.dash-stat-icon-wrap {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dash-stat-value {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: var(--dash-text-main);
+}
+
+.dash-stat-trend {
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--dash-primary);
+}
+
+/* Charts Grid */
+.dash-charts-grid {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 1.8fr 1fr;
+    gap: 20px;
+}
+
+.dash-card {
+    background: var(--dash-card-bg);
+    padding: 20px;
+    border-radius: 24px;
+    border: 1px solid var(--dash-border);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+}
+
+.chart-container-large {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+}
+
+.dash-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+.dash-card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--dash-text-main);
+    margin-bottom: 4px;
+}
+
+/* Health Items */
+.dash-content-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.health-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--dash-border);
+}
+
+.health-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--dash-text-muted);
+}
+
+.health-value {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--dash-text-main);
+}
+
+.health-icon {
+    color: var(--dash-primary);
+}
+
+.status-good {
+    color: var(--dash-success);
+}
+
+/* AI Insight Box */
+.dash-ai-insight-box {
+    margin-top: auto;
+    background: linear-gradient(135deg, rgba(120, 23, 107, 0.06), rgba(59, 130, 246, 0.06));
+    padding: 16px;
+    border-radius: 20px;
+    border: 1px solid rgba(120, 23, 107, 0.15);
+}
+
+.ai-box-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--dash-primary);
+    font-weight: 800;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+}
+
+.ai-box-text {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--dash-text-main);
+    margin-bottom: 12px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    /* Compatibility fix */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.ai-box-btn {
+    width: 100%;
+    background: var(--dash-primary);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 14px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 4px 12px rgba(120, 23, 107, 0.2);
+}
+
+.ai-box-btn:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(120, 23, 107, 0.3);
+}
+
+/* Dark Mode Tweaks */
+[data-theme="dark"] .dash-ai-insight-box {
+    background: rgba(120, 23, 107, 0.1);
+    border-color: rgba(120, 23, 107, 0.3);
+}
+
+[data-theme="dark"] .dash-stat-card:hover {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* Responsive Overrides */
+@media (max-width: 1200px) {
+    .dash-charts-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .dash-main-refactored {
+        padding: 16px;
+    }
+
+    .dash-stat-value {
+        font-size: 1.5rem;
+    }
+
+    .dashboard-toolbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+}

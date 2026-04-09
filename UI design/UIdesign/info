@@ -1,0 +1,53 @@
+
+// ✅ Dashboard layout builder
+
+// What I Changed:
+// Strict Visual Instruction: I added a new rule to the AI's core instructions (
+// gemini.py
+// ). It is now strictly forbidden from including chart suggestion tags when answering general theory, definitions (like "What is data science?"), or non-data-related questions.
+// Context-Aware Analysis: The AI will now only trigger the 📈 All Charts and 📊 Chart configuration buttons when the user's question is explicitly about:
+// Visualizing trends.
+// Comparing specific columns from the uploaded data.
+// Analyzing performance or statistics from the file.
+// Result:
+// Theory Question: Ask "What is data science?" → The AI will give a detailed markdown explanation without any chart buttons.
+// Data Question: Ask "Show me the sales over time" → The AI will analyze your file and provide the chart buttons as usual.
+
+
+
+// Flexible Formats: Even if you haven't clicked a specific type, the file picker will now default to accepting all supported analysis formats (.csv, .xlsx, .json).
+
+
+
+// ✅ AI Assistant Page — Now Complete & High-End
+// 🏗️ What was built / fixed in this session:
+// Feature	Status
+// Full-page two-panel layout (left info panel + right chat)	✅
+// All chatbot logic duplicated (send, file upload, chart nav, chart selector)	✅
+// Typing indicator with animated dots	✅
+// Upload prompt buttons (📈 All Charts / 📊 Chart Configuration) — only on fresh upload	✅
+// Quick-prompt chips on first load	✅
+// Auto-resize textarea + Shift+Enter newline	✅
+// Message timestamps shown below each bubble	✅
+// Character counter next to send button	✅
+// Drag-drop zone hint in left panel (click to upload)	✅
+// Message count pill in left panel	✅
+// Clear conversation button with hover effect	✅
+// uploadPrompt stripped on restore — no ghost buttons on reload	✅
+// Responsive — left panel auto-hides on narrow viewports	✅
+// JSX lint errors fixed — timestamp wrapped inside proper parent div	✅
+// Send button hover micro-animation (scale + deeper shadow)	✅
+// Context-aware header — shows "📎 Data loaded" or "No data loaded"	✅
+
+// File Compatibility: If the file is extremely large or in an unsupported format, the processing might time out.
+
+
+//  What has been improved:
+// Comprehensive AI Defaults: The AI is now explicitly instructed to include all available numeric metrics (like Sales, Profit, and Revenue) in the chart suggestions by default. It will only focus on a single metric if you specifically ask for it (e.g., "show me only Sales").
+// Smarter Embedded Rendering: I've updated the chart component in the chat window to automatically detect and include all numeric columns if the AI gives a general visualization recommendation. This ensures you get a full picture of your data distribution without having to ask for each legend separately.
+// Pie Chart Handling: For Pie charts, the AI is now trained to pick the most relevant metric automatically while notifying you that other metrics are available for selection.
+// Backend Optimization: I also fixed a minor logic issue in the backend connection script to ensure chart generation is more reliable during high-traffic periods
+// 
+// 
+// The dashboard is fully responsive and automatically adapts its layout for tablets and mobile devices while maintaining its high-end visual integrity..
+

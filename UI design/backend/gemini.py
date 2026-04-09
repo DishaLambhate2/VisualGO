@@ -76,8 +76,7 @@ def ask_gemini(prompt: str, data_context: Optional[str] = ""):
                 print(f"🤖 Connecting to: {model_name}...")
                 model = genai.GenerativeModel(
                     model_name=model_name,
-                    system_instruction=system_instruction
-                )
+                    system_instruction=system_instruction              )
                 response = model.generate_content(full_prompt)
                 
                 if response and response.text:
